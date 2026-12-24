@@ -8,6 +8,30 @@
   </head>
 
   <body>
+  <section class="bloque">
+    <h2>Buzon azumanga</h2>
+    <p>Deja una preguntita, un mensajito, una idea de dibujo (relacionado a azumanga daioh o yotsuba&!) o lo que quieras</p>
+
+    <form id="buzon-anonimo" action="https://formspree.io/f/xljnovvy" method="POST">
+      <label for="mensaje-anonimo">Escibre aqui lo que quieres :3</label>
+      <textarea
+        id="mensaje-anonimo"
+        name="mensaje"
+        rows="4"
+        maxlength="500"
+        required
+        placeholder="Algo super bueno escrito aqui"
+        ></textarea>
+
+      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+      <button type="submit" id="btn-enviar-buzon" class="boton-sata">
+        Enviar
+      </button>
+      <p id="estado-buzon" aria-live="polite"></p>
+    </form>
+  </section>
+
     <header class="encabezado">
       <span class="titulo">Bienvenidos al:</span>
       <h1>El rincon azumanga</h1>
@@ -26,30 +50,6 @@
         </p>
         <img src="ah.png" alt="ah" />
         <img src="ah2.png" alt="ah2" />
-      </section>
-
-      <section class="bloque">
-        <h2>Buzon azumanga</h2>
-        <p>Deja una preguntita, un mensajito, una idea de dibujo (relacionado a azumanga daioh o yotsuba&!) o lo que quieras</p>
-
-        <form id="buzon-anonimo" action="https://formspree.io/f/xljnovvy" method="POST">
-          <label for="mensaje-anonimo">Escibre aqui lo que quieres :3</label>
-          <textarea
-            id="mensaje-anonimo"
-            name="mensaje"
-            rows="4"
-            maxlength="500"
-            required
-            placeholder="Algo super bueno escrito aqui"
-            ></textarea>
-
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
-
-          <button type="submit" id="btn-enviar-buzon" class="boton-sata">
-            Enviar
-          </button>
-          <p id="estado-buzon" aria-live="polite"></p>
-        </form>
       </section>
 
       <script>
